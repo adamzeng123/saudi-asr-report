@@ -4,9 +4,11 @@ Reports from tests on a server with two RTX PRO 6000D GPUs.
 
 - Saudi Arabic: [English](index.html) · [中文](zh.html). Four models, the same 300 SADA clips: 100 Gulf, 100 Hijazi and 100 Najdi.
 - Urdu: [English](urdu.html) · [中文](urdu-zh.html). Whisper Large-v3, Large-v3-Turbo and kingabzpro Urdu Large-v3, using the same 300 FLEURS recordings.
-- Dual-GPU capacity: included in each language report. [Full methods in English](capacity.html) · [完整测试方法](capacity-zh.html).
+- Complete-file concurrency: included in each language report. [Full methods in English](capacity.html) · [完整测试方法](capacity-zh.html).
 
-Choose a recording to play it alongside the reference and model transcripts. CSV and JSON downloads contain the measured errors, timings and resource summaries. Capacity tests are full-recording HTTP requests, not live telephone calls.
+- Live telephone replay: [Arabic / English](index.html#streaming) · [阿语 / 中文](zh.html#streaming) · [Urdu / English](urdu.html#streaming) · [乌尔都语 / 中文](urdu-zh.html#streaming). Latency, GPU/CPU/RAM use and all tested call levels are included.
+
+Choose a recording to play it alongside the reference and model transcripts. CSV and JSON downloads contain the measured errors, timings and resource summaries. Complete-file request concurrency and real-time telephone replay are reported separately. Telephone replay uses two audio tracks per call, 20 ms paced G.711 frames, and sustained confirmation at the highest passing load. It measures ASR over localhost WebSocket, not SIP/RTP switch capacity.
 
 ## Preview
 
